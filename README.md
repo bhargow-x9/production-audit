@@ -19,6 +19,5 @@ When building or changing a website, web app or backend, use the vibeshipping sk
 
 Start a new Claude Code session afterwards. To update later, run `git pull` in the skill folder.
 
-## Source
 
-Checks condensed from "103 Things Developers Should Know Before Shipping to Production" by VikasBuilds (vikasbuilds.com), reviewed 29 November 2026. The original content belongs to its author.
+
