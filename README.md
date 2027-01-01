@@ -58,7 +58,3 @@ This is a review aid, not proof that a system is secure. Load tests, attack payl
 ## Help
 
 Found a check that is wrong or missing? [Open an issue](https://github.com/bhargow-x9/production-audit/issues). If the audit caught something real, a star helps others find it.
-
-## Credit
-
-The checks are condensed from "103 Things Developers Should Know Before Shipping to Production" by [VikasBuilds](https://vikasbuilds.com). This project is independent of VikasBuilds.
