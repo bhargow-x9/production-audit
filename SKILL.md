@@ -1,9 +1,9 @@
 ---
-name: vibeshipping
-description: This skill should be used while building or changing any website, web app or backend (database, API, auth, uploads, payments, deployment, AI features), and to report whether it is ready to ship, using 103 checks covering security, database, performance, reliability, privacy and more. Trigger on writing or editing such code, and on "vibeshipping", "am I ready to launch", "security report", "production readiness", "review before deploy" or "can I ship this".
+name: production-audit
+description: This skill should be used while building or changing any website, web app or backend (database, API, auth, uploads, payments, deployment, AI features), and to report whether it is ready to ship, using 103 checks covering security, database, performance, reliability, privacy and more. Trigger on writing or editing such code, and on "production audit", "vibeshipping", "am I ready to launch", "security report", "production readiness", "review before deploy" or "can I ship this".
 ---
 
-# Vibeshipping
+# Production Audit
 
 Review an app against 103 pre-launch checks and report what is actually proven.
 
@@ -12,7 +12,7 @@ Review an app against 103 pre-launch checks and report what is actually proven.
 ## Two modes
 
 - **Building** (writing or changing code): read only the sections of `references/checks.md` the change touches and meet those checks in the code as it is written. Do not add features nobody asked for (status page, feature flags, 2FA); mention a missing one once if it matters. End with a line naming anything relevant that is still untested. No report.
-- **Report** (`/vibeshipping`, or asked whether the app is ready or secure): follow the workflow below.
+- **Report** (`/production-audit`, or asked whether the app is ready or secure): follow the workflow below.
 
 ## Report workflow
 

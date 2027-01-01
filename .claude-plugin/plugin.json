@@ -1,0 +1,7 @@
+{
+  "name": "production-audit",
+  "description": "103-check production readiness audit for Claude Code. A check passes only when it was tested.",
+  "author": { "name": "Bhargow Kumar", "url": "https://github.com/bhargow-x9" },
+  "repository": "https://github.com/bhargow-x9/production-audit",
+  "keywords": ["production-readiness", "security", "audit", "checklist"]
+}

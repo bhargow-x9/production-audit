@@ -1,0 +1,12 @@
+{
+  "name": "production-audit",
+  "owner": { "name": "Bhargow Kumar" },
+  "description": "Production readiness audit for Claude Code.",
+  "plugins": [
+    {
+      "name": "production-audit",
+      "source": "./",
+      "description": "103-check production readiness audit for Claude Code."
+    }
+  ]
+}
